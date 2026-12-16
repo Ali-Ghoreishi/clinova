@@ -7,6 +7,10 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from app.core.config import settings
 from app.database.base import Base
 
+from app.modules.doctors.models import Doctor
+from app.modules.patients.models import Patient
+from app.modules.appointments.models import Appointment
+
 config = context.config
 
 if config.config_file_name is not None:

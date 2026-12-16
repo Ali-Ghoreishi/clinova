@@ -24,6 +24,6 @@ ignore = ["F401"]
 
 [project]
 name = "clinova"
-version = "0.1.0"
+version = "0.1.1"
 description = "Online Clinic Appointment Booking System"
 requires-python = ">=3.12"
